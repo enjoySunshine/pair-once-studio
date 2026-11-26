@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-80 -1548 1456 1628" width="720" height="805" data-panel="opensans-a" data-family="OpenSans Regular" data-text="A" data-cell-advances="1296" data-starts="0" data-advance="1296" data-removed="0">
+  <title>OpenSans Regular A</title>
+  <desc>cell advances 1296; starts 0; advance 1296; removed 0.</desc>
+  <rect x="-80" y="-1548" width="1456" height="1628" fill="#111827"/>
+  <g transform="scale(1,-1)" fill="#f4f1ea">
+      <g data-gid="36" transform="translate(0 0)"><path d="M1120 0L938 465L352 465L172 0L0 0L578 1468L721 1468L1296 0ZM885 618L715 1071Q682 1157 647 1282Q625 1186 584 1071L412 618Z"/></g>
+  </g>
+</svg>

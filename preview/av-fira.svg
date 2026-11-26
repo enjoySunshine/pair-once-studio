@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-74 -769 1263 849" width="720" height="484" data-panel="fira-av" data-family="Fira Sans Regular" data-text="AV" data-cell-advances="559,556" data-starts="0,559" data-advance="1115" data-removed="14" data-second-start="559">
+  <title>Fira Sans Regular AV</title>
+  <desc>cell advances 559,556; starts 0,559; advance 1115; removed 14.</desc>
+  <rect x="-74" y="-769" width="1263" height="849" fill="#111827"/>
+  <g transform="scale(1,-1)" fill="#f4f1ea">
+      <g data-gid="3" transform="translate(0 0)"><path d="M467 0L415 173L154 173L102 0L6 0L227 689L347 689L567 0ZM177 250L392 250L285 610Z"/></g>
+      <g data-gid="298" transform="translate(559 0)"><path d="M550 689L330 0L228 0L6 689L108 689L281 103L454 689Z"/></g>
+  </g>
+</svg>

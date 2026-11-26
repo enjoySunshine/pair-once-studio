@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-62 -1542 2254 1642" width="720" height="525" data-panel="opensans-to" data-family="OpenSans Regular" data-text="To" data-cell-advances="990,1237" data-starts="0,990" data-advance="2227" data-removed="143" data-second-start="990">
+  <title>OpenSans Regular To</title>
+  <desc>cell advances 990,1237; starts 0,990; advance 2227; removed 143.</desc>
+  <rect x="-62" y="-1542" width="2254" height="1642" fill="#111827"/>
+  <g transform="scale(1,-1)" fill="#f4f1ea">
+      <g data-gid="55" transform="translate(0 0)"><path d="M651 0L481 0L481 1311L18 1311L18 1462L1114 1462L1114 1311L651 1311Z"/></g>
+      <g data-gid="82" transform="translate(990 0)"><path d="M1122 549Q1122 281 987 130.5Q852 -20 614 -20Q467 -20 353 49Q239 118 177 247Q115 376 115 549Q115 817 249 966.5Q383 1116 621 1116Q851 1116 986.5 963Q1122 810 1122 549ZM287 549Q287 339 371 229Q455 119 618 119Q781 119 865.5 228.5Q950 338 950 549Q950 758 865.5 866.5Q781 975 616 975Q453 975 370 868Q287 761 287 549Z"/></g>
+  </g>
+</svg>

@@ -119,19 +119,15 @@ export default class LayoutEngine {
       glyphRun.positions.reverse();
     }
 
-    // if kerning is not supported by GPOS, do kerning with the TrueType/AAT kern table
-    if (
-      (!positioned || !positioned.kern) &&
-      glyphRun.features.kern !== false &&
-      this.font.kern
-    ) {
-      if (!this.kernProcessor) {
-        this.kernProcessor = new KernProcessor(this.font);
-      }
-
-      this.kernProcessor.process(glyphRun.glyphs, glyphRun.positions);
-      glyphRun.features.kern = true;
+    // Apply pair kerning exactly once across GPOS and the TrueType/AAT kern
+    // table. KernProcessor#applyOnce skips the kern table when the OT engine
+    // already handled the `kern` feature, so the same pair is never collected
+    // twice.
+    if (!this.kernProcessor) {
+      this.kernProcessor = new KernProcessor(this.font);
     }
+
+    this.kernProcessor.applyOnce(glyphRun, positioned);
   }
 
   hideDefaultIgnorables(glyphs, positions) {

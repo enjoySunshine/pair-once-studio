@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-65 -769 1134 861" width="720" height="547" data-panel="fira-to" data-family="Fira Sans Regular" data-text="To" data-cell-advances="462,584" data-starts="0,462" data-advance="1046" data-removed="55" data-second-start="462">
+  <title>Fira Sans Regular To</title>
+  <desc>cell advances 462,584; starts 0,462; advance 1046; removed 55.</desc>
+  <rect x="-65" y="-769" width="1134" height="861" fill="#111827"/>
+  <g transform="scale(1,-1)" fill="#f4f1ea">
+      <g data-gid="254" transform="translate(0 0)"><path d="M507 689L497 608L306 608L306 0L211 0L211 608L15 608L15 689Z"/></g>
+      <g data-gid="566" transform="translate(462 0)"><path d="M293 539Q404 539 465.5 465Q527 391 527 264Q527 182 499 119.5Q471 57 418 22.5Q365 -12 292 -12Q181 -12 119 62Q57 136 57 263Q57 345 85 407.5Q113 470 166 504.5Q219 539 293 539ZM293 465Q156 465 156 263Q156 62 292 62Q428 62 428 264Q428 465 293 465Z"/></g>
+  </g>
+</svg>
